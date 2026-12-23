@@ -1,0 +1,36 @@
+# Quest Laser Studio · QLS
+
+**A new workspace for laser show creation, animation and stage design.**
+
+Developed by Quest A Studio, Dubai. QLS is currently in private development. This page shares the product's direction and verified milestones, not the private source code or downloads.
+
+## Where we are going
+
+- Fast visual show creation: music-oriented timelines, editable graphics, text, 3D animation and mapping.
+- One independent environment for multiple projector families, rather than a single hardware ecosystem.
+- Dedicated Laser Man choreography workspace: stage-scale visualization, performer pose references, themed effects and musical timing.
+- A creative assistant that helps the operator prepare editable effects and animation.
+
+## Development updates — December 2026
+
+**Spatial Laser Man rehearsal:** a shared stage scene with front, top, side, rear and perspective views, adjustable podium dimensions, performer silhouette, grid, orbit and zoom. The rehearsal is screen-only.
+
+**Fast 3D creation:** compatible vector imports into the wireframe editor, extrusion, procedural actions, editable animation keys and preview.
+
+**Show production:** music reference, timeline editing, reusable effects and ILDA gallery.
+
+**Controller compatibility:** an isolated discovery layer now includes seven registered open-protocol driver families. Real device output and compatibility are still being verified; the software does not yet claim production hardware support.
+
+## Availability
+
+QLS is not yet available for public download. A demo may be released after the development and verification stages. This page will carry product updates.
+
+---
+
+## Русский
+
+Quest Laser Studio — независимая среда для создания лазерных шоу, мэппинга, 3D-анимаций и хореографии Laser Man. Проект разрабатывается Quest A Studio в Дубае.
+
+В декабре реализованы масштабная пространственная репетиция с несколькими ракурсами, быстрый редактор 3D-анимаций, музыкальный монтаж, галерея ILDA и начальный слой обнаружения открытых контроллеров. Работа с реальным оборудованием ещё требует отдельной проверки.
+
+**Сейчас исходники и сборки закрыты.** Здесь будут публиковаться только новости о возможностях продукта. Демо-версия появится после достаточной проверки.
