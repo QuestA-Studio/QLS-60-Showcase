@@ -13,6 +13,8 @@ Developed by Quest A Studio, Dubai. QLS is currently in private development. Thi
 
 ## Development updates — December 2026
 
+**23 December · Stage-lighting interfaces:** experimental USB Pro and Open DMX (VCP), local QLC+ bridge, selected-node Art-Net output, input monitor and received timecode display. One active universe; offline software checks passed, physical device compatibility remains unverified.
+
 **23 December · Virtual DMX Studio and compact workspace:** a separate lighting-scenario editor with one virtual universe, addressed channel values and time keys, connected to the shared rehearsal timeline. Edits and live faders update linked scenario clips. File, media, tools and presets now use compact menus to free up editing space. Virtual lighting preview only; physical DMX output is not implemented.
 
 **23 December · Shape editor and background media:** independently editable virtual artwork vertices and shape keys, plus the same local ILDA gallery and preset library in background rehearsal clips, with playback speed, fades and rotation. Screen-only rehearsal.
@@ -46,6 +48,8 @@ QLS is not yet available for public download. A demo may be released after the d
 ## Русский
 
 Quest Laser Studio — независимая среда для создания лазерных шоу, мэппинга, 3D-анимаций и хореографии Laser Man. Проект разрабатывается Quest A Studio в Дубае.
+
+**23 декабря:** экспериментальные интерфейсы обычного сценического света USB Pro и Open DMX (VCP), локальный шлюз QLC+, Art-Net для выбранного узла и universe, монитор входных данных и отображение timecode. Один активный universe; программные тесты пройдены, совместимость реальных приборов ещё не проверена.
 
 **23 декабря:** отдельная DMX Studio для виртуальных световых сценариев: один виртуальный universe, адреса каналов, ключи и общая шкала времени. Изменения сцены и фейдеров сразу отражаются в связанных клипах. Компактное меню освобождает рабочую область. Физический DMX-выход пока не реализован.
 
