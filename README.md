@@ -13,6 +13,8 @@ Developed by Quest A Studio, Dubai. QLS is currently in private development. Thi
 
 ## Development updates — December 2026
 
+**23 December · Shape editor and background media:** independently editable virtual artwork vertices and shape keys, plus the same local ILDA gallery and preset library in background rehearsal clips, with playback speed, fades and rotation. Screen-only rehearsal.
+
 **23 December · Synchronized video:** a local video reference track follows the rehearsal timeline, with adjustable start offset, scrubbing and a separate ordinary display preview. Local MP4 playback tested; external display verification and network video remain pending.
 
 **23 December · Independent artwork objects:** compose several visual objects in each choreography clip, edit their individual motion keys, colour and visibility, and orbit the rehearsal scene with the middle mouse button. Context menus simplify timeline editing. Screen-only rehearsal.
@@ -42,6 +44,8 @@ QLS is not yet available for public download. A demo may be released after the d
 ## Русский
 
 Quest Laser Studio — независимая среда для создания лазерных шоу, мэппинга, 3D-анимаций и хореографии Laser Man. Проект разрабатывается Quest A Studio в Дубае.
+
+**23 декабря:** редактор отдельных вершин и ключей виртуальных фигур, общая локальная галерея ILDA и пресеты для фоновых клипов с настройками скорости, появления, затухания и вращения. Экранная репетиция.
 
 **23 декабря:** локальная видеодорожка с общей шкалой репетиции, смещением старта, перемоткой и отдельным окном для обычного дисплея. Воспроизведение MP4 проверено; внешний экран и сетевой видеовыход ещё требуют проверки и разработки соответственно.
 
