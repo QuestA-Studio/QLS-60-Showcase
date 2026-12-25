@@ -13,6 +13,8 @@ Developed by Quest A Studio, Dubai. QLS is currently in private development. Thi
 
 ## Development updates — December 2026
 
+**26 December · Atlas, Prism and Dubai:** QLS enters a new stage of private creative development. The growing original content library now includes 192 main ILDA gallery files, additional 3D variants, themed animations and coordinated multi-part compositions. New example shows include a twelve-scene journey through Dubai. The workspace supports searching and previewing assets, grouping clips and editing a show on a shared timeline. These are internal software previews; hardware verification and public downloads remain pending.
+
 **23 December · Stage-lighting interfaces:** experimental USB Pro and Open DMX (VCP), local QLC+ bridge, selected-node Art-Net output, input monitor and received timecode display. One active universe; offline software checks passed, physical device compatibility remains unverified.
 
 **23 December · Virtual DMX Studio and compact workspace:** a separate lighting-scenario editor with one virtual universe, addressed channel values and time keys, connected to the shared rehearsal timeline. Edits and live faders update linked scenario clips. File, media, tools and presets now use compact menus to free up editing space. Virtual lighting preview only; physical DMX output is not implemented.
@@ -48,6 +50,8 @@ QLS is not yet available for public download. A demo may be released after the d
 ## Русский
 
 Quest Laser Studio — независимая среда для создания лазерных шоу, мэппинга, 3D-анимаций и хореографии Laser Man. Проект разрабатывается Quest A Studio в Дубае.
+
+**26 декабря · Atlas, Prism и Dubai:** QLS вышла на новый этап закрытой разработки. Оригинальная библиотека уже включает 192 основных ILDA-файла, дополнительные 3D-варианты, тематические анимации и составные композиции. Среди новых примеров — шоу из двенадцати сцен об истории Дубая. Доступны поиск и предпросмотр материалов, группировка клипов и редактирование на общей монтажной шкале. Пока это внутренние программные испытания; проверка оборудования и публичный выпуск впереди.
 
 **23 декабря:** экспериментальные интерфейсы обычного сценического света USB Pro и Open DMX (VCP), локальный шлюз QLC+, Art-Net для выбранного узла и universe, монитор входных данных и отображение timecode. Один активный universe; программные тесты пройдены, совместимость реальных приборов ещё не проверена.
 
