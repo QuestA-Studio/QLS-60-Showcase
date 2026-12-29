@@ -13,6 +13,8 @@ Developed by Quest A Studio, Dubai. QLS is currently in private development. Thi
 
 ## Development updates — December 2026
 
+**29 December · R113, original artwork and modular controller direction:** Our latest private Windows preview, R113, improves the local assistant layout at Windows display scaling up to 200%. The development team reports 53/53 automated tests and 22/22 isolated checks of the installed build. The separate artwork atelier has prepared 215 further original subjects for review and import into the gallery; these are not yet claimed as part of the installed library. A separate command-interface prototype explores typed editing plans, previews, confirmation and undo, with integration into QLS underway. The QLS-DAC-60 design is being simplified around a wired Base using USB/Ethernet, a 5 V power option and future detachable expansion modules for SD playback, DMX/Art-Net and wireless connectivity. The controller remains at the engineering stage, with no validated physical playback or production release. Explore our [development showcase](https://qls.questastudio.com).
+
 **26 December · Atlas, Prism and Dubai:** QLS enters a new stage of private creative development. The growing original content library now includes 192 main ILDA gallery files, additional 3D variants, themed animations and coordinated multi-part compositions. New example shows include a twelve-scene journey through Dubai. The workspace supports searching and previewing assets, grouping clips and editing a show on a shared timeline. These are internal software previews; hardware verification and public downloads remain pending.
 
 **23 December · Stage-lighting interfaces:** experimental USB Pro and Open DMX (VCP), local QLC+ bridge, selected-node Art-Net output, input monitor and received timecode display. One active universe; offline software checks passed, physical device compatibility remains unverified.
@@ -50,6 +52,8 @@ QLS is not yet available for public download. A demo may be released after the d
 ## Русский
 
 Quest Laser Studio — независимая среда для создания лазерных шоу, мэппинга, 3D-анимаций и хореографии Laser Man. Проект разрабатывается Quest A Studio в Дубае.
+
+**29 декабря · R113, авторские анимации и модульная архитектура контроллера:** В новой закрытой Windows-сборке R113 улучшено отображение локального помощника при масштабировании интерфейса до 200%. Команда разработки сообщает о 53/53 автоматических тестах и 22/22 изолированных проверках установленной сборки. В отдельной художественной мастерской подготовлено 215 новых авторских сюжетов для проверки и импорта; их интеграция в установленную галерею ещё продолжается. Отдельный прототип командного интерфейса демонстрирует планы редактирования, предпросмотр, подтверждение и отмену; внедрение в QLS в работе. QLS-DAC-60 разрабатывается как проводная база USB/Ethernet с дополнительным входом 5 В и будущими отдельными модулями SD, DMX/Art-Net и Wi-Fi. Аппаратное воспроизведение не подтверждено, серийный выпуск ещё не начат. [Сайт проекта](https://qls.questastudio.com).
 
 **26 декабря · Atlas, Prism и Dubai:** QLS вышла на новый этап закрытой разработки. Оригинальная библиотека уже включает 192 основных ILDA-файла, дополнительные 3D-варианты, тематические анимации и составные композиции. Среди новых примеров — шоу из двенадцати сцен об истории Дубая. Доступны поиск и предпросмотр материалов, группировка клипов и редактирование на общей монтажной шкале. Пока это внутренние программные испытания; проверка оборудования и публичный выпуск впереди.
 
